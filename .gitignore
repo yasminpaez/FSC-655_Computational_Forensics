@@ -1,0 +1,5 @@
+*.db
+__pycache__/
+demo_evidence/
+demo_report.md
+report.md
