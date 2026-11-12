@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="810" viewBox="0 0 900 810" font-family="Arial, Helvetica, sans-serif" font-size="15">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222"/>
+    </marker>
+  </defs>
+  <rect width="900" height="810" fill="#ffffff"/>
+  <text x="450" y="24" text-anchor="middle" font-size="17" font-weight="bold" fill="#000a45">Every prime from 2 up to the number I type</text>
+
+  <g stroke="#222" stroke-width="2" fill="none">
+    <!-- main line -->
+    <line x1="260" y1="64"  x2="260" y2="80"  marker-end="url(#a)"/>
+    <line x1="260" y1="124" x2="260" y2="168" marker-end="url(#a)"/>
+    <line x1="370" y1="215" x2="418" y2="215" marker-end="url(#a)"/>
+    <line x1="260" y1="260" x2="260" y2="298" marker-end="url(#a)"/>
+    <line x1="260" y1="342" x2="260" y2="378" marker-end="url(#a)"/>
+    <line x1="260" y1="470" x2="260" y2="508" marker-end="url(#a)"/>
+    <line x1="260" y1="552" x2="260" y2="588" marker-end="url(#a)"/>
+    <line x1="260" y1="680" x2="260" y2="718" marker-end="url(#a)"/>
+    <!-- inner repetition: back to the divisor diamond -->
+    <polyline points="150,635 60,635 60,425 148,425" marker-end="url(#a)"/>
+    <line x1="150" y1="740" x2="60" y2="740"/>
+    <line x1="60" y1="740" x2="60" y2="635"/>
+    <!-- divisors done: is_prime? -->
+    <line x1="370" y1="425" x2="528" y2="425" marker-end="url(#a)"/>
+    <line x1="640" y1="470" x2="640" y2="508" marker-end="url(#a)"/>
+    <!-- outer repetition: back to the number diamond -->
+    <line x1="750" y1="425" x2="840" y2="425"/>
+    <line x1="750" y1="530" x2="840" y2="530"/>
+    <polyline points="840,530 840,146 263,146" marker-end="url(#a)"/>
+  </g>
+
+  <!-- start / end: rounded boxes -->
+  <rect x="200" y="34" width="120" height="30" rx="15" fill="#3a3a3a"/>
+  <text x="260" y="54" text-anchor="middle" fill="#fff" font-weight="bold">start</text>
+  <rect x="420" y="199" width="100" height="32" rx="16" fill="#3a3a3a"/>
+  <text x="470" y="220" text-anchor="middle" fill="#fff" font-weight="bold">end</text>
+
+  <!-- steps: boxes -->
+  <rect x="95" y="82" width="330" height="42" rx="3" fill="#e8eaf6" stroke="#000a45" stroke-width="2"/>
+  <text x="260" y="100" text-anchor="middle">ASK "Up to what number?"</text>
+  <text x="260" y="117" text-anchor="middle">SET limit TO the answer, as a whole number</text>
+
+  <rect x="120" y="300" width="280" height="42" rx="3" fill="#e8eaf6" stroke="#000a45" stroke-width="2"/>
+  <text x="260" y="318" text-anchor="middle">take the next number</text>
+  <text x="260" y="335" text-anchor="middle">SET is_prime TO TRUE</text>
+
+  <rect x="150" y="510" width="220" height="42" rx="3" fill="#e8eaf6" stroke="#000a45" stroke-width="2"/>
+  <text x="260" y="536" text-anchor="middle">take the next divisor</text>
+
+  <rect x="150" y="720" width="220" height="42" rx="3" fill="#e8eaf6" stroke="#000a45" stroke-width="2"/>
+  <text x="260" y="746" text-anchor="middle">SET is_prime TO FALSE</text>
+
+  <rect x="530" y="510" width="220" height="42" rx="3" fill="#e8eaf6" stroke="#000a45" stroke-width="2"/>
+  <text x="640" y="536" text-anchor="middle" font-weight="bold">SAY number</text>
+
+  <!-- decisions: diamonds (blue = repetition, orange = decision) -->
+  <polygon points="260,170 370,215 260,260 150,215" fill="#2f6fd6"/>
+  <text x="260" y="211" text-anchor="middle" fill="#fff" font-weight="bold">numbers left,</text>
+  <text x="260" y="228" text-anchor="middle" fill="#fff" font-weight="bold">2 to limit?</text>
+
+  <polygon points="260,380 370,425 260,470 150,425" fill="#2f6fd6"/>
+  <text x="260" y="421" text-anchor="middle" fill="#fff" font-weight="bold">divisors left,</text>
+  <text x="260" y="438" text-anchor="middle" fill="#fff" font-weight="bold">2 to number - 1?</text>
+
+  <polygon points="260,590 370,635 260,680 150,635" fill="#b84a00"/>
+  <text x="260" y="631" text-anchor="middle" fill="#fff" font-weight="bold">divisor divides</text>
+  <text x="260" y="648" text-anchor="middle" fill="#fff" font-weight="bold">number exactly?</text>
+
+  <polygon points="640,380 750,425 640,470 530,425" fill="#b84a00"/>
+  <text x="640" y="430" text-anchor="middle" fill="#fff" font-weight="bold">is_prime?</text>
+
+  <!-- yes / no labels -->
+  <g font-weight="bold" font-size="14">
+    <text x="376" y="207" fill="#555">no</text>
+    <text x="268" y="285" fill="#2f6fd6">yes</text>
+    <text x="268" y="495" fill="#2f6fd6">yes</text>
+    <text x="378" y="417" fill="#555">no: all tried</text>
+    <text x="268" y="705" fill="#b84a00">yes</text>
+    <text x="100" y="627" fill="#555">no</text>
+    <text x="648" y="495" fill="#b84a00">yes</text>
+    <text x="760" y="417" fill="#555">no</text>
+  </g>
+  <g font-size="13" fill="#444" font-style="italic">
+    <text x="70" y="410">back: next divisor</text>
+    <text x="848" y="300" transform="rotate(90 848 300)">back: next number</text>
+    <text x="290" y="790">% gives the remainder: 9 % 3 is 0, so 3 divides 9 exactly</text>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+# Tell me every prime number from 2 up to the number I type.
+# A prime: a whole number above 1 that can be divided with no remainder
+# only by 1 and by itself.
+ASK "Up to what number? "
+SET limit TO the answer, as a whole number
+FOR EACH number FROM 2 TO limit:
+    SET is_prime TO TRUE
+    FOR EACH divisor FROM 2 TO number - 1:
+        IF divisor DIVIDES number EXACTLY:
+            SET is_prime TO FALSE
+    IF is_prime:
+        SAY number
