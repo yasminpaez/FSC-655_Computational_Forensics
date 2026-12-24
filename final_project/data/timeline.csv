@@ -1,0 +1,17 @@
+record_id,source_db,utc_time,flags
+browser-1,browser_history.db,2026-01-10 10:00:00,
+browser-2,browser_history.db,2026-01-10 10:05:42,
+browser-3,browser_history.db,2026-01-11 23:59:59,DELETED_FLAG
+browser-5,browser_history.db,2026-01-12 00:00:00,
+ios-1,ios_notes.db,2026-02-14 08:00:00,
+ios-2,ios_notes.db,2026-02-15 19:45:10,DELETED_FLAG
+ios-3,ios_notes.db,2026-02-20 13:20:00,
+android-1,android_chat.db,2026-03-01 14:30:00,
+android-2,android_chat.db,2026-03-01 14:41:12,
+android-3,android_chat.db,2026-03-02 09:05:00,DELETED_FLAG
+ios-5,ios_notes.db,2026-03-03 06:59:59,
+android-4,android_chat.db,2026-03-08 15:00:00,TZ_OFFSET
+android-6,android_chat.db,2026-03-09 22:15:30,
+android-5,android_chat.db,,NULL_TIMESTAMP
+browser-4,browser_history.db,,NULL_TIMESTAMP
+ios-4,ios_notes.db,,NULL_TIMESTAMP

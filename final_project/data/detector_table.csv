@@ -1,0 +1,14 @@
+record_id,raw_number,format_chosen,right_format,flagged
+android-1,1772375400000,Unix milliseconds,Unix milliseconds,no
+android-2,1772376072000,Unix milliseconds,Unix milliseconds,no
+android-3,1772442300000,Unix milliseconds,Unix milliseconds,no
+android-4,1772964000000,Unix milliseconds,Unix milliseconds,no
+android-6,1773094530000,Unix milliseconds,Unix milliseconds,no
+ios-1,792748800,Cocoa seconds,Cocoa seconds,no
+ios-2,792877510,Cocoa seconds,Cocoa seconds,no
+ios-3,793286400,Cocoa seconds,Cocoa seconds,no
+ios-5,794213999,Cocoa seconds,Cocoa seconds,no
+browser-1,13412512800000000,WebKit microseconds,WebKit microseconds,no
+browser-2,13412513142000000,WebKit microseconds,WebKit microseconds,no
+browser-3,13412649599000000,WebKit microseconds,WebKit microseconds,no
+browser-5,13412649600000000,WebKit microseconds,WebKit microseconds,no
